@@ -22,4 +22,9 @@ public class ProductServiceImpl implements ProductService {
         List<Product> products = productRepository.searchProduct(query);
         return products;
     }
+
+    @Override
+    public Product createProduct(Product product) {
+        return productRepository.save(product);
+    }
 }

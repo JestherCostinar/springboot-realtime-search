@@ -22,7 +22,7 @@ public class Product {
 
     private boolean active;
 
-    private String imagegUrl;
+    private String imageUrl;
 
     @CreationTimestamp
     private LocalDateTime dateCreated;
@@ -40,7 +40,7 @@ public class Product {
         this.name = name;
         this.description = description;
         this.active = active;
-        this.imagegUrl = imagegUrl;
+        this.imageUrl = imagegUrl;
         this.dateCreated = dateCreated;
         this.dateUpdated = dateUpdated;
     }
@@ -86,11 +86,11 @@ public class Product {
     }
 
     public String getImagegUrl() {
-        return imagegUrl;
+        return imageUrl;
     }
 
     public void setImagegUrl(String imagegUrl) {
-        this.imagegUrl = imagegUrl;
+        this.imageUrl = imagegUrl;
     }
 
     public LocalDateTime getDateCreated() {
